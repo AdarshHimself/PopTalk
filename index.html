@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Speedy Slice | Fast Pizza Delivery</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <style>
+        /* Use the Inter font family defined in the head */
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        /* Simple animation for fade-in effect on load */
+        .fade-in {
+            animation: fadeInAnimation 1s ease-in-out;
+        }
+        @keyframes fadeInAnimation {
+            0% { opacity: 0; transform: translateY(10px); }
+            100% { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold text-gray-900 flex items-center">
+                <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-red-600 mr-2"><path d="M15.2 9.2a2.3 2.3 0 0 1 3.6 3.6l-8.6 8.6a.5.5 0 0 1-.7 0l-3.6-3.6a.5.5 0 0 1 0-.7Z"/><path d="m21.2 15.2-6-6"/><path d="M8.2 3.2a2.3 2.3 0 0 1 3.6 0l.4.4.2-.2a2.8 2.8 0 0 0-4-4l-1 1a2.8 2.8 0 0 0 0 4Z"/></svg>
+                Speedy Slice
+            </div>
+            
+            <div class="hidden md:flex items-center space-x-6">
+                <a href="#features" class="text-gray-600 hover:text-red-600 transition duration-300">Our Pizzas</a>
+                <a href="#pricing" class="text-gray-600 hover:text-red-600 transition duration-300">Deals</a>
+                <a href="#contact" class="text-gray-600 hover:text-red-600 transition duration-300">Contact</a>
+                <a href="#" class="bg-red-600 text-white px-5 py-2 rounded-lg hover:bg-red-700 transition duration-300 shadow">Order Now</a>
+            </div>
+            
+            <div class="md:hidden">
+                <button id="menu-btn" class="text-gray-600 focus:outline-none">
+                    <i data-lucide="menu" class="w-6 h-6"></i>
+                </button>
+            </div>
+        </nav>
+        
+        <div id="mobile-menu" class="hidden md:hidden">
+            <a href="#features" class="block py-2 px-6 text-sm text-gray-700 hover:bg-gray-100">Our Pizzas</a>
+            <a href="#pricing" class="block py-2 px-6 text-sm text-gray-700 hover:bg-gray-100">Deals</a>
+            <a href="#contact" class="block py-2 px-6 text-sm text-gray-700 hover:bg-gray-100">Contact</a>
+            <div class="px-6 py-4">
+                 <a href="#" class="block bg-red-600 text-white text-center px-5 py-2 rounded-lg hover:bg-red-700 transition duration-300 shadow">Order Now</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="bg-white fade-in">
+            <div class="container mx-auto px-6 py-20 md:py-32 text-center">
+                <h1 class="text-4xl md:text-6xl font-bold text-gray-900 leading-tight">Hot & Fresh Pizza, Delivered Fast</h1>
+                <p class="mt-4 text-lg md:text-xl text-gray-600 max-w-2xl mx-auto">Craving a delicious pizza? Get your favorite pies made with the freshest ingredients and delivered piping hot to your door in minutes.</p>
+                <div class="mt-8 flex justify-center space-x-4">
+                    <a href="#" class="bg-red-600 text-white px-8 py-3 rounded-lg text-lg font-medium hover:bg-red-700 transition duration-300 shadow-lg transform hover:scale-105">Order Now</a>
+                    <a href="#" class="bg-gray-200 text-gray-800 px-8 py-3 rounded-lg text-lg font-medium hover:bg-gray-300 transition duration-300 transform hover:scale-105">View Menu</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="features" class="py-20">
+            <div class="container mx-auto px-6">
+                <h2 class="text-3xl font-bold text-center text-gray-900 mb-12">What Makes Us Special</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-12 text-center">
+                    
+                    <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-2xl transition-shadow duration-300">
+                        <div class="bg-red-100 text-red-600 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-6">
+                             <i data-lucide="zap" class="w-8 h-8"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-2">Speedy Delivery</h3>
+                        <p class="text-gray-600">Our dedicated delivery fleet ensures your pizza arrives hot, fresh, and on time. No more cold dinners!</p>
+                    </div>
+
+                    <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-2xl transition-shadow duration-300">
+                        <div class="bg-red-100 text-red-600 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-6">
+                            <i data-lucide="leaf" class="w-8 h-8"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-2">Premium Ingredients</h3>
+                        <p class="text-gray-600">We use only the finest ingredients, from vine-ripened tomatoes to locally sourced cheeses and fresh-made dough.</p>
+                    </div>
+
+                    <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-2xl transition-shadow duration-300">
+                        <div class="bg-red-100 text-red-600 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-6">
+                            <i data-lucide="mouse-pointer-click" class="w-8 h-8"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-2">Easy Online Ordering</h3>
+                        <p class="text-gray-600">Customize your pizza and place your order in seconds with our simple, user-friendly website.</p>
+                    </div>
+                    
+                </div>
+            </div>
+        </section>
+
+        <section id="pricing" class="bg-red-600">
+            <div class="container mx-auto px-6 py-20 text-center">
+                <h2 class="text-3xl font-bold text-white mb-4">Hungry? Don't Wait!</h2>
+                <p class="text-red-200 text-lg mb-8 max-w-xl mx-auto">Your next delicious meal is just a few clicks away. Check out our full menu of gourmet pizzas, sides, and drinks.</p>
+                <a href="#" class="bg-white text-red-600 px-10 py-4 rounded-lg text-lg font-bold hover:bg-gray-100 transition duration-300 shadow-xl transform hover:scale-105">Browse Full Menu</a>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contact" class="bg-gray-800 text-white">
+        <div class="container mx-auto px-6 py-8">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-400">&copy; 2k25 Speedy Slice. All rights reserved.</p>
+                <div class="flex space-x-4 mt-4 md:mt-0">
+                    <a href="#" class="text-gray-400 hover:text-white transition duration-300"><i data-lucide="twitter"></i></a>
+                    <a href="#" class="text-gray-400 hover:text-white transition duration-300"><i data-lucide="instagram"></i></a>
+                    <a href="#" class="text-gray-400 hover:text-white transition duration-300"><i data-lucide="facebook"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+  window.watsonAssistantChatOptions = {
+    integrationID: "b8ac4ffb-418f-4be3-a1a7-99a2a817d7e1", // The ID of this integration.
+    region: "au-syd", // The region your integration is hosted in.
+    serviceInstanceID: "5bb58e03-ff87-4878-9c4d-ed5378b0352e", // The ID of your service instance.
+    onLoad: async (instance) => { await instance.render(); }
+  };
+  setTimeout(function(){
+    const t=document.createElement('script');
+    t.src="https://web-chat.global.assistant.watson.appdomain.cloud/versions/" + (window.watsonAssistantChatOptions.clientVersion || 'latest') + "/WatsonAssistantChatEntry.js";
+    document.head.appendChild(t);
+  });
+</script>
+
+</body>
+</html>
